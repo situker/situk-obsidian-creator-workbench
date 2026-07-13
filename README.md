@@ -183,8 +183,8 @@ situk-obsidian-creator-workbench/
 
 ## 作者与署名
 
-作者：司徒K  
-公众号：司徒K  
-主页：[www.situking.com](https://www.situking.com)
+- 作者：司徒K
+- 公众号：司徒K
+- 主页：[www.situking.com](https://www.situking.com)
 
 转载、修改或二次分发时，请保留作者署名及本仓库链接。
