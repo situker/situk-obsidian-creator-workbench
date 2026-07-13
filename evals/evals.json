@@ -1,0 +1,23 @@
+{
+  "skill_name": "situk-obsidian-creator-workbench",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "我刚装好 Obsidian，里面基本是空的。帮我做成一个适合公众号和小红书创作的工作台，要有漂亮首页和完整工作流。",
+      "expected_output": "识别 Vault、备份配置、生成全宽仪表盘、内容目录、模板和协作规则，并完成校验。",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "这是我现在的 Obsidian 首页截图，为什么卡片都被压成竖条？请按参考图优化，但不要动我已有的两千篇笔记。",
+      "expected_output": "诊断可读行宽与 CSS 网格问题，只更新首页和样式，保留已有内容并提供备份。",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "帮我整理一篇 Obsidian 使用教程，不需要改我的 Vault。",
+      "expected_output": "识别为普通写作任务，不执行 Vault 装修流程。",
+      "files": []
+    }
+  ]
+}

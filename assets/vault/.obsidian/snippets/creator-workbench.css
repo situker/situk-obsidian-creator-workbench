@@ -1,0 +1,99 @@
+.creator-dashboard {
+  --file-line-width: 1480px;
+  --dash-bg: #071220;
+  --dash-card: rgba(8, 16, 29, .86);
+  --dash-line: rgba(196, 202, 210, .24);
+  --dash-gold: #f0c66f;
+  --dash-text: #eef0f3;
+  --dash-muted: #aeb4bf;
+}
+
+.creator-dashboard.markdown-preview-view,
+.creator-dashboard.markdown-source-view.mod-cm6 .cm-scroller {
+  background: radial-gradient(circle at 58% -12%, #1b3554 0, #0d2037 27%, var(--dash-bg) 64%);
+}
+
+/* 首页是仪表盘，不显示 Obsidian 的笔记标题、属性编辑器和源码行号。 */
+.creator-dashboard .inline-title,
+.creator-dashboard .metadata-container,
+.creator-dashboard .cm-gutters {
+  display: none !important;
+}
+
+.creator-dashboard.markdown-source-view.mod-cm6 .cm-editor,
+.creator-dashboard.markdown-source-view.mod-cm6 .cm-scroller {
+  padding-top: 0 !important;
+}
+
+.creator-dashboard .markdown-preview-sizer {
+  width: min(100%, 1480px) !important;
+  max-width: 1480px !important;
+  margin-inline: auto !important;
+  padding: 72px 54px 110px !important;
+  color: var(--dash-text);
+}
+
+.creator-dashboard .markdown-preview-section,
+.creator-dashboard .markdown-preview-section > div,
+.creator-dashboard.is-readable-line-width .markdown-preview-sizer,
+.creator-dashboard.is-readable-line-width .markdown-preview-section {
+  width: 100% !important;
+  max-width: none !important;
+}
+
+.creator-dashboard.markdown-source-view.mod-cm6 .cm-sizer,
+.creator-dashboard.markdown-source-view.mod-cm6 .cm-contentContainer,
+.creator-dashboard.markdown-source-view.mod-cm6 .cm-content {
+  width: min(100%, 1480px) !important;
+  max-width: 1480px !important;
+}
+
+.creator-dashboard .hero-date { text-align:center; letter-spacing:.22em; color:var(--dash-muted); font:600 16px/1.5 Inter, sans-serif; }
+.creator-dashboard .hero-title { text-align:center; margin:3px 0 -2px; color:#f5f4ef; font:900 clamp(58px,8vw,106px)/1.05 Georgia,"Noto Serif SC",serif; letter-spacing:.03em; text-shadow:0 8px 35px rgba(0,0,0,.22); }
+.creator-dashboard .hero-subtitle { text-align:center; font:700 22px/1.8 Georgia,"Noto Serif SC",serif; color:#d8d9dc; }
+.creator-dashboard .hero-flow { text-align:center; margin-top:10px; color:var(--dash-gold); font:700 18px/1.8 Georgia,"Noto Serif SC",serif; letter-spacing:.12em; }
+.creator-dashboard .theme-pills { display:flex; justify-content:flex-end; gap:10px; margin:18px 0 20px; }
+.creator-dashboard .theme-pills span { border:1px solid var(--dash-line); border-radius:999px; padding:7px 16px; color:var(--dash-gold); background:rgba(5,12,22,.45); font-weight:700; }
+
+.creator-dashboard .stat-grid { display:grid; grid-template-columns:repeat(4,minmax(210px,1fr)); gap:20px; }
+.creator-dashboard .dash-card { box-sizing:border-box; border:1px solid var(--dash-line); border-radius:20px; background:var(--dash-card); box-shadow:0 14px 40px rgba(0,0,0,.12); }
+.creator-dashboard .stat { min-height:175px; padding:28px 30px; }
+.creator-dashboard .stat b { display:block; color:#e6ddca; font:700 19px/1.2 Georgia,"Noto Serif SC",serif; }
+.creator-dashboard .stat strong { display:block; margin:17px 0 6px; color:#fff; font:800 49px/1 Georgia,serif; }
+.creator-dashboard .stat small { color:var(--dash-muted); font-size:15px; }
+
+.creator-dashboard .main-grid { display:grid; grid-template-columns:1.05fr 1.08fr 1.12fr; gap:20px; margin-top:20px; }
+.creator-dashboard .main-grid>.dash-card { min-height:330px; padding:27px 30px; }
+.creator-dashboard .dash-card h2 { margin:0 0 24px; color:#f1d69b; font:700 23px/1.35 Georgia,"Noto Serif SC",serif; text-align:left; }
+.creator-dashboard .profile-card p { color:#d1d4da; font-size:17px; line-height:1.75; }
+.creator-dashboard .profile-card .profile-detail { color:var(--dash-muted); font-size:15px; line-height:1.7; }
+.creator-dashboard .platform-box { margin:26px 0; border:1px solid var(--dash-line); border-radius:12px; padding:17px; color:#f1d69b; font-weight:700; line-height:1.8; }
+.creator-dashboard .gold-link { color:var(--dash-gold) !important; font-weight:700; text-decoration:none !important; }
+.creator-dashboard .profile-links { display:flex; flex-direction:column; align-items:flex-start; gap:10px; }
+.creator-dashboard .nav-card h2 { text-align:center; }
+.creator-dashboard .nav-grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+.creator-dashboard .nav-grid a { display:block; padding:15px 12px; border:1px solid var(--dash-line); border-radius:12px; background:rgba(255,255,255,.025); color:var(--dash-gold) !important; text-align:center; font-size:17px; font-weight:700; text-decoration:none !important; transition:.16s ease; }
+.creator-dashboard .nav-grid a:hover { transform:translateY(-2px); border-color:var(--dash-gold); background:rgba(240,198,111,.08); }
+.creator-dashboard .rhythm-card h2 { text-align:center; }
+.creator-dashboard .rhythm-body { display:flex; align-items:center; justify-content:center; gap:30px; padding-top:18px; }
+.creator-dashboard .rhythm-ring { width:138px; height:138px; flex:0 0 138px; display:grid; place-items:center; border-radius:50%; background:conic-gradient(var(--dash-gold) 0 25%, #242c3a 25% 50%, var(--dash-gold) 50% 75%, #242c3a 75%); }
+.creator-dashboard .rhythm-ring:before { content:""; position:absolute; width:92px; height:92px; border-radius:50%; background:#0a1321; }
+.creator-dashboard .rhythm-ring span { position:relative; z-index:1; text-align:center; }
+.creator-dashboard .rhythm-ring b,.creator-dashboard .rhythm-ring small { display:block; }
+.creator-dashboard .rhythm-ring small { color:var(--dash-muted); margin-top:3px; }
+.creator-dashboard .rhythm-copy { line-height:1.9; color:#e2e3e7; }
+.creator-dashboard .rhythm-copy small { display:block; max-width:180px; margin-top:22px; color:var(--dash-muted); }
+.creator-dashboard .pipeline { display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:14px; margin-top:16px; padding:20px; color:#e8e9ec; }
+.creator-dashboard .pipeline span { color:var(--dash-gold); font-weight:700; }
+.creator-dashboard .pipeline i { color:#6f7988; font-style:normal; }
+
+@media (max-width:900px) {
+  .creator-dashboard .stat-grid { grid-template-columns:repeat(2,minmax(210px,1fr)); }
+  .creator-dashboard .main-grid { grid-template-columns:1fr; }
+  .creator-dashboard .hero-title { font-size:58px; }
+}
+@media (max-width:560px) {
+  .creator-dashboard .markdown-preview-sizer { padding:48px 18px 80px !important; }
+  .creator-dashboard .stat-grid { grid-template-columns:1fr; }
+  .creator-dashboard .theme-pills { justify-content:center; }
+}
